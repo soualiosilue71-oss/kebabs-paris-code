@@ -4,5 +4,8 @@
 !*.py
 !*.R
 !README.md
+!rapport/*.qmd
+!rapport/*.bib
+!rapport/*.tex
 !.gitignore
 __pycache__/

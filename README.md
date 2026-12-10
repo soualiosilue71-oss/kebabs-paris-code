@@ -7,7 +7,7 @@ Questions : comment expliquer la répartition des kebabs à Paris ? Sont-ils moi
 
 ## Données absentes
 
-Ce dépôt contient **uniquement les scripts**. Les données, les cartes et les résultats n'y sont pas, car les conditions de kebab-frites.com interdisent de rediffuser ses données. Sans elles, les scripts se lisent, mais toute la chaîne ne peut pas être relancée telle quelle.
+Ce dépôt contient **uniquement les scripts et le texte du rapport**. Les données, les cartes et les résultats n'y sont pas, car les conditions de kebab-frites.com interdisent de rediffuser ses données. Sans elles, les scripts se lisent, mais toute la chaîne ne peut pas être relancée telle quelle.
 
 Les autres sources sont ouvertes et se téléchargent avec les scripts de collecte :
 
@@ -42,6 +42,8 @@ Les dossiers gardent la même organisation que le projet complet : les chemins d
 **Étape 4 : modèle (R)** : `script_modele.R` (régression logistique et forêt aléatoire), `script_interface.R` (carte des prédictions et simulateur)
 
 **Présentation (Python)** : `script_pptx.py` (première version du PowerPoint), `build_presentation_interactive.py` (diaporama HTML avec les cartes interactives)
+
+**Rapport (Quarto)** : `rapport/SILUE_PAMPA_rapport_SAE303EMS01.qmd`. Les images ne sont pas fournies, donc le PDF ne peut pas être régénéré à partir de ce dépôt.
 
 ## Bibliothèques
 
