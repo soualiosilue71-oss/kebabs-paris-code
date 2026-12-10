@@ -27,7 +27,7 @@ Les dossiers gardent la même organisation que le projet complet : les chemins d
 1. Collecte (dossiers `donnee brute`) : `script_recolte.py` (OpenStreetMap), `script_kebab_brute.py` (kebab-frites), `script_collecte_gares.py`, `script_collecte_insee.py`, `script_collecte_arrondissements.py`
 2. Nettoyage (dossiers `donnee traiter`) : `script_nettoyage_osm.py`, `script_nettoyage_kebabfrites.py`, `script_nettoyage_gares.py`, `script_nettoyage_insee.py`, `script_nettoyage_arrondissements.py`
 3. Fusion et contrôle : `script_fusion.py`, `script_echantillon.py`
-4. Carte et planning : `script_carte_insee.py`, `script_gantt.py`
+4. Carte : `script_carte_insee.py`
 
 **Étape 2 : exploration spatiale (Python)** : `script_carte_brute.py`, `script_densite.py`, `script_constats.py`
 
@@ -47,5 +47,5 @@ Les dossiers gardent la même organisation que le projet complet : les chemins d
 
 ## Bibliothèques
 
-- Python : `requests`, `pandas`, `matplotlib`, `python-pptx`, `Pillow` (et `truststore`, facultatif) ; le reste vient de la bibliothèque standard.
+- Python : `requests`, `pandas`, `python-pptx`, `Pillow` (et `truststore`, facultatif) ; le reste vient de la bibliothèque standard.
 - R : `randomForest` ; le reste est en R de base.
