@@ -1,0 +1,8 @@
+# Ce depot ne contient que du code : aucune donnee, aucune carte, aucun rendu
+*
+!*/
+!*.py
+!*.R
+!README.md
+!.gitignore
+__pycache__/
