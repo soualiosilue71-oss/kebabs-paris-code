@@ -5,7 +5,7 @@ lang: fr
 format:
   pdf:
     documentclass: article
-    output-file: SILUE_PAMPA_rapport_SAE303EMS01.pdf
+    output-file: SILUE_PAMBA_rapport_SAE303EMS01.pdf
     papersize: a4
     # Mise en page de la charte de l'IUT : marges 3 cm à gauche, 2 cm ailleurs ;
     # texte en Times New Roman 12 pt, titres et légendes en Arial
@@ -80,7 +80,7 @@ Nous formulons une hypothèse par sous-question :
 - **H4** : l'est et le centre de Paris en comptent plus que l'ouest et la périphérie.
 - **H5** : les kebabs proches d'une gare sont moins bien notés.
 
-Le projet est mené en binôme par SILUE Soualio et PAMPA Emmanuel, sous la supervision de M. Sébastien PINEL. La répartition des tâches figure dans le diagramme de Gantt prévisionnel (annexe 1). Les documents de travail sont partagés sur un espace Google Drive commun, et le code sur un dépôt GitHub (annexe 2).
+Le projet est mené en binôme par SILUE Soualio et PAMBA Emmanuel, sous la supervision de M. Sébastien PINEL. La répartition des tâches figure dans le diagramme de Gantt prévisionnel (annexe 1). Les documents de travail sont partagés sur un espace Google Drive commun, et le code sur un dépôt GitHub (annexe 2).
 
 # Études existantes sur la rumeur
 

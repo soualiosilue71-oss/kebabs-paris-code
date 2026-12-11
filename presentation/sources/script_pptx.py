@@ -4,7 +4,7 @@ SAE - Mener une etude (kebabs a Paris)
 Version PowerPoint MODIFIABLE de la presentation (meme contenu que presentation.html / le PDF),
 dans le style des presentations de l'auteur : fond blanc, Times New Roman, titres en gras centres,
 logos IUT et UPVD sur la page de garde. Chaque texte est une zone de texte modifiable.
-Sortie : SILUE_PAMPA_presentation_SAE303EMS01.pptx (dans le dossier presentation, un niveau au-dessus)
+Sortie : SILUE_PAMBA_presentation_SAE303EMS01.pptx (dans le dossier presentation, un niveau au-dessus)
 Necessite python-pptx.
 """
 import os
@@ -17,7 +17,7 @@ from PIL import Image
 ICI = os.path.dirname(os.path.abspath(__file__))
 IMG_RAPPORT = os.path.join(ICI, "..", "..", "rapport", "images")
 IMG = os.path.join(ICI, "images")
-SORTIE = os.path.join(ICI, "..", "SILUE_PAMPA_presentation_SAE303EMS01.pptx")
+SORTIE = os.path.join(ICI, "..", "SILUE_PAMBA_presentation_SAE303EMS01.pptx")
 
 NOIR, GRIS, ROUGE = RGBColor(0x11, 0x11, 0x11), RGBColor(0x44, 0x44, 0x44), RGBColor(0xC8, 0x10, 0x2E)
 VERT, BLEU, BRUN = RGBColor(0x2E, 0x7D, 0x4F), RGBColor(0x1F, 0x4E, 0x79), RGBColor(0x8A, 0x6D, 0x3B)
@@ -102,7 +102,7 @@ texte(s, Inches(1.2), Inches(2.0), W - Inches(2.4), Inches(1.9), ["Étude statis
       taille=48, gras=True, align=PP_ALIGN.CENTER, ancre=MSO_ANCHOR.MIDDLE)
 texte(s, Inches(1.2), Inches(3.9), W - Inches(2.4), Inches(0.5),
       ["SAE5.EMS.01 – Mener une étude statistique dans un domaine d’application"], taille=18, align=PP_ALIGN.CENTER)
-texte(s, Inches(1.6), Inches(4.7), Inches(4.5), Inches(1.3), ["Réalisé par :", "SILUE Soualio", "PAMPA Emmanuel"], taille=20)
+texte(s, Inches(1.6), Inches(4.7), Inches(4.5), Inches(1.3), ["Réalisé par :", "SILUE Soualio", "PAMBA Emmanuel"], taille=20)
 texte(s, Inches(8.2), Inches(4.7), Inches(4.0), Inches(1.0), ["Sous la direction de :", "M. PINEL Sébastien"], taille=20)
 texte(s, Inches(1.2), Inches(6.6), W - Inches(2.4), Inches(0.5), ["Année universitaire : 2026–2027"],
       taille=20, gras=True, align=PP_ALIGN.CENTER)

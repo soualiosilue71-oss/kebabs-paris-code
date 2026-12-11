@@ -203,8 +203,8 @@ go((parseInt(location.hash.slice(1), 10) || 1) - 1);
 </body>"""
 rep("</body>", SCRIPT)
 html = html.replace("__MAPS__", json.dumps(MAPS))
-rep("<title>SILUE PAMPA – Soutenance SAE303EMS01</title>",
-    "<title>SILUE PAMPA – Soutenance SAE303EMS01 (interactive)</title>")
+rep("<title>SILUE PAMBA – Soutenance SAE303EMS01</title>",
+    "<title>SILUE PAMBA – Soutenance SAE303EMS01 (interactive)</title>")
 
 SORTIE.write_text(html, encoding="utf-8")
 print("ecrit :", SORTIE, round(len(html) / 1e6, 1), "Mo,", html.count("<section"), "diapositives")

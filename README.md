@@ -1,7 +1,7 @@
 # Étude de l'implantation des kebabs à Paris : code source
 
 Scripts de la SAE5.EMS.01 « Mener une étude statistique dans un domaine d'application » (BUT Science des données, IUT de Perpignan, 2026-2027).
-Auteurs : SILUE Soualio et PAMPA Emmanuel.
+Auteurs : SILUE Soualio et PAMBA Emmanuel.
 
 Questions : comment expliquer la répartition des kebabs à Paris ? Sont-ils moins bien notés près des grandes gares ?
 
@@ -43,7 +43,7 @@ Les dossiers gardent la même organisation que le projet complet : les chemins d
 
 **Présentation (Python)** : `script_pptx.py` (première version du PowerPoint), `build_presentation_interactive.py` (diaporama HTML avec les cartes interactives)
 
-**Rapport (Quarto)** : `rapport/SILUE_PAMPA_rapport_SAE303EMS01.qmd`. Les images ne sont pas fournies, donc le PDF ne peut pas être régénéré à partir de ce dépôt.
+**Rapport (Quarto)** : `rapport/SILUE_PAMBA_rapport_SAE303EMS01.qmd`. Les images ne sont pas fournies, donc le PDF ne peut pas être régénéré à partir de ce dépôt.
 
 ## Bibliothèques
 
